@@ -6,7 +6,7 @@ import lombok.Data;
 @Data
 @AllArgsConstructor
 public class ProductoMaxStockResponse {
-    private String producto;
     private String sucursal;
+    private String producto;
     private int stock;
 }
