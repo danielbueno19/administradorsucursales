@@ -35,7 +35,7 @@ public class FranquiciaService {
     }
 
     // 4. Agregar producto
-    Mono<Franquicia> agregarProducto(String franquiciaId, String nombreSucursal, Producto producto){
+    public Mono<Franquicia> agregarProducto(String franquiciaId, String nombreSucursal, Producto producto){
         return repository.findById(franquiciaId)
                 .switchIfEmpty(Mono.error(new RuntimeException("Franquicia no encontrada")))
                 .flatMap(franquicia -> {

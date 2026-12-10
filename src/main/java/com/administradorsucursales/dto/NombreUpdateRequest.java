@@ -9,5 +9,5 @@ public class NombreUpdateRequest {
     private String nombreActual;
 
     @NotBlank(message = "El nuevo nomre no puede estar vacio")
-    private String nuevoNomre;
+    private String nuevoNombre;
 }
