@@ -1,8 +1,6 @@
 spring:
   application:
     name: administradorsucursales
-  profiles:
-    active: dev
 
 server:
   port: 8080
@@ -32,4 +30,3 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_URI}
-
